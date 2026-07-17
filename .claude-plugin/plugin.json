@@ -1,0 +1,11 @@
+{
+  "name": "he-yi-wei",
+  "description": "何意味 / 什么意思 — 解释术语、代码、报错含义的 skill。",
+  "version": "1.0.0",
+  "author": {
+    "name": "rice-awa"
+  },
+  "homepage": "https://github.com/rice-awa/he-yi-wei.SKILL",
+  "repository": "https://github.com/rice-awa/he-yi-wei.SKILL",
+  "license": "MIT"
+}

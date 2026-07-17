@@ -1,0 +1,26 @@
+{
+  "name": "he-yi-wei",
+  "owner": {
+    "name": "rice-awa"
+  },
+  "description": "何意味 / 什么意思 — 解释术语、代码、报错含义的 plugin marketplace。",
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "he-yi-wei",
+      "source": "./",
+      "description": "解释术语/代码/报错含义的 skill：默认只解释，明确要建议才给建议。",
+      "version": "1.0.0",
+      "author": {
+        "name": "rice-awa"
+      },
+      "homepage": "https://github.com/rice-awa/he-yi-wei.SKILL",
+      "repository": "https://github.com/rice-awa/he-yi-wei.SKILL",
+      "license": "MIT",
+      "category": "explanation",
+      "keywords": ["explain", "meaning", "何意味", "什么意思", "chinese", "japanese"]
+    }
+  ]
+}
