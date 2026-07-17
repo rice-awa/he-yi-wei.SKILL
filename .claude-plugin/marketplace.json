@@ -1,5 +1,5 @@
 {
-  "name": "he-yi-wei",
+  "name": "rice-awa",
   "owner": {
     "name": "rice-awa"
   },
@@ -9,7 +9,7 @@
   },
   "plugins": [
     {
-      "name": "he-yi-wei",
+  "name": "he-yi-wei",
       "source": "./",
       "description": "解释术语/代码/报错含义的 skill：默认只解释，明确要建议才给建议。",
       "version": "1.0.0",
